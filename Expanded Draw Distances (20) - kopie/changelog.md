@@ -1,3 +1,8 @@
+## Expanded Draw Distances V0.915
+- Added Lanters and Bonfires to Kronos Island
+
+  Extra Lanterns and Bonfires have been added to Kronos Island. Bonfires indicate a Memory Token Platforming Section, while Lanterns indicate important landmarks, such as Monologue Placements, Puzzles, Cyberspace Portals, etc.
+
 ## Expanded Draw Distances V0.911
 - First Server Update
 - Further Refined All Islands and Increased the start of more Memory Token Platforming Sections.
