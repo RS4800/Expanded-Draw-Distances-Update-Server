@@ -1,4 +1,4 @@
-## Expanded Draw Distances V0.91
+## Expanded Draw Distances V0.916
 - Added Bonfires to Ares Island. Lanterns do not load their models on Ares Island, and I am not sure if this will be fixed.
 - Re-implemented the lanterns and bonfires across Kronos and Ares Island partially to a new gedit, in order to make it an option.
 
