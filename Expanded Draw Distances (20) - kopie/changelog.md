@@ -13,5 +13,5 @@ Extra Lanterns and Bonfires have been added to Kronos Island. Bonfires indicate 
 
 I may want to experiment with adding torches to the start and end of each Memory Token Platforming Section, to help with navigation and to signal to the player that they already completed the section if they choose to cyloop the torch.
 
-## Expanded Draw Distance V 0.91
+## Expanded Draw Distance V0.91
 - 1st Release
